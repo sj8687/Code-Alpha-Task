@@ -1,0 +1,12 @@
+[submodule "Ecommm-FE"]
+	path = Ecommm-FE
+	url = https://github.com/sj8687/Eccom-FE.git
+[submodule "Ecommm-BE"]
+	path = Ecommm-BE
+	url = https://github.com/sj8687/Eccom-BE.git
+[submodule "X-FE"]
+	path = X-FE
+	url = https://github.com/sj8687/XX-clone.git
+[submodule "X-BE"]
+	path = X-BE
+	url = https://github.com/sj8687/XX-BE.git
